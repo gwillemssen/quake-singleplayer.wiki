@@ -1,0 +1,3 @@
+[Link](https://youtu.be/Ix1MUThRJmI) to greybox video.
+
+I began with the floor for each room. I created each room separately, completely finishing it before moving on. Many of the rooms have slanted or arched ceilings, and I'll be adding more architectural details later on. For each room, I like to visualize exactly how it will look after I do the floor and then do the walls and ceiling last after I know how the room will look. I go back in and add details like pillars or beams on the ceiling or boxes and other things on the floor after I'm finished making the bare box of the room. I enjoy experimenting with odd shapes and geometry in my levels and some of the ceilings and pillars are going to be made of weird, irregular shapes. 
