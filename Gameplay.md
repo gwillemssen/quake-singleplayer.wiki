@@ -11,4 +11,4 @@ I put some ammo stacked on boxes. I thought this was kinda funny.
 Here are the zombies on the ledges for the player to shoot down.
 
 ### Video
-Finally, [here](https://cdn.discordapp.com/attachments/765050620700393492/788980009179545610/unknown.png) is the link to the walkthrough video.
+Finally, [here](https://www.youtube.com/watch?v=tCdiBhxhuqo&feature=youtu.be) is the link to the walkthrough video.
