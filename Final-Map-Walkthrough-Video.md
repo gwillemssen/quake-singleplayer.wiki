@@ -1,0 +1,3 @@
+Going into this project I knew what I had in mind, but I wasn't sure if I could make it into reality. I feel as though I did justice to my original vision with this map, and I learned a lot as well as had fun doing it. Making quake maps is easy and good practice for level design, and I can see myself making more in the future. 
+
+[Here](https://youtu.be/Ugm7N-eVsPE) is the video showing the final walkthrough. I tried to record it fullscreen this time but something was wonky with my recording software and it would only display in the top left corner. Sorry about that. 
